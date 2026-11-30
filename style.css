@@ -1,0 +1,407 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101827;
+    color: white;
+    line-height: 1.7;
+    padding: 25px;
+}
+
+h1 {
+    color: #45c6a5;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #45c6a5;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* HEADER DESIGN */
+header {
+    background-color: #172338;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #45c6a5;
+}
+
+header h2 {
+    color: #45c6a5;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* NAVIGATION LINKS */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #45c6a5;
+}
+
+/* WEBSITE SECTIONS */
+section {
+    padding: 25px 20px;
+    text-align: left;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1, h2 {
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* CONTACT LINK */
+#contact a {
+    display: inline-block;
+    background-color: #45c6a5;
+    color: #101827;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    background-color: white;
+}
+#home {
+    text-align: center;
+}
+
+#about, #skills, #contact {
+    text-align: left;
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    section {
+        padding: 20px 15px;
+        text-align: left;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+}
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.skill {
+    background-color: #00ff66;
+    color: black;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.project-card {
+    background-color: #111;
+    border: 1px solid #00ff66;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    color: #00ff66;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: white;
+    line-height: 1.5;
+}
+.contact-btn {
+    display: inline-block;
+    background-color: #00ff66;
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 10px 5px;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: white;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ff66;
+}
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 30px;
+}
+
+footer h3 {
+    color: #00ff66;
+    margin-bottom: 10px;
+}
+html {
+    scroll-behavior: smooth;
+}
+.logo-container {
+    text-align: center;
+    padding: 15px;
+}
+
+.logo {
+    width: 220px;
+    max-width: 90%;
+    height: auto;
+    display: inline-block;
+}
+@media (max-width: 600px) {
+    .logo {
+        width: 180px;
+    }
+
+    .logo-container {
+        padding: 10px;
+    }
+}
+body {
+    background: linear-gradient(135deg, #050505, #101b14, #050505);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    color: #00ff66;
+}
+section {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px 20px;
+    border-bottom: 1px solid #1c3b29;
+}
+
+section h2 {
+    margin-bottom: 15px;
+}
+
+section p {
+    line-height: 1.7;
+}
+#backToTop {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 20px;
+    background-color: #00ff66;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.site-header {
+margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 20px;
+    background-color: #080d0a;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img {
+    width: 92px;
+    height: 92px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    color: #00ff66;
+    margin: 0;
+}
+
+.site-header nav a {
+    display: inline-block;
+    padding: 9px 15px;
+    border: 1px solid #00ff66;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    transition: 0.3s;
+}
+
+.site-header nav a:hover {
+    background: #00ff66;
+    color: #080d0a;
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .site-header nav {
+        justify-content: center;
+        gap: 8px;
+    }
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #00ff66;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 220px;
+}
+
+@media (max-width: 600px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* PREXTECH PROJECT GALLERY */
+
+#projects {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.project-card {
+    display: inline-block;
+    width: 280px;
+    margin: 15px;
+    padding: 15px;
+    background: #080d0a;
+    border: 1px solid #00ff66;
+    border-radius: 18px;
+    vertical-align: top;
+    box-shadow: 0 5px 15px rgba(0, 255, 102, 0.15);
+}
+
+.project-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.project-card h3 {
+    color: #00ff66;
+    margin-top: 15px;
+}
+
+.project-card p {
+    color: white;
+    line-height: 1.6;
+}
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    .project-card {
+        width: 90%;
+        margin: 12px auto;
+        display: block;
+        box-sizing: border-box;
+    }
+
+    .project-card img {
+        height: 200px;
+    }
+
+    #projects {
+        padding: 25px 10px;
+    }
+}
+/* PROJECT CARD HOVER EFFECT */
+
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 255, 102, 0.3);
+}
+/* SMOOTH WEBSITE SCROLLING */
+
+html {
+    scroll-behavior: smooth;
+}
