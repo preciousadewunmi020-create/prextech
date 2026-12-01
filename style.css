@@ -405,9 +405,7 @@ margin-bottom: 20px;
 html {
     scroll-behavior: smooth;
 }
-
-
-/* PREXTECH ONE-ROW NAVIGATION */
+/* PREXTECH FIVE BUTTONS IN ONE ROW */
 
 .site-header nav {
     display: flex !important;
@@ -416,17 +414,18 @@ html {
     justify-content: space-between !important;
     align-items: center !important;
     width: 100% !important;
-    gap: 5px !important;
+    gap: 3px !important;
 }
 
 .site-header nav a {
     display: inline-flex !important;
-    flex: 1 1 0 !important;
+    flex: 1 1 20% !important;
+    min-width: 0 !important;
     justify-content: center !important;
     align-items: center !important;
     white-space: nowrap !important;
-    padding: 10px 4px !important;
-    font-size: 13px !important;
+    padding: 9px 2px !important;
+    font-size: 12px !important;
     margin: 0 !important;
     box-sizing: border-box !important;
 }
